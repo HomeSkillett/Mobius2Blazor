@@ -3,34 +3,40 @@
 :root {
 
   /* =============================================
-     SIZE SCALE (SizesNew.xaml — 8-point grid)
-     Use these for everything under 64px
+     SIZE SCALE (SizesNew.xaml) — spacing primitives, named by px value
+     Use these for everything under 64px. Semantic tokens below point at them.
      ============================================= */
   --size-1: 1px;
   --size-3: 3px;
+  --size-4: 4px;
   --size-6: 6px;
+  --size-8: 8px;
+  --size-10: 10px;
   --size-12: 12px;
+  --size-14: 14px;
+  --size-16: 16px;
   --size-18: 18px;
   --size-20: 20px;
   --size-24: 24px;
   --size-36: 36px;
+  --size-40: 40px;
   --size-44: 44px;
   --size-56: 56px;
 
   /* =============================================
      SPACING
      ============================================= */
-  --spacing-field: 18px;           /* FieldSpacing — vertical gap between form fields */
-  --spacing-item: 1px;             /* ItemSpacing — minimal gap between list items */
-  --spacing-field-to-field: 14px;  /* FieldToField — legacy field gap */
-  --spacing-section-to-header: 24px; /* SectionToHeaderDistance */
-  --spacing-section-to-section: 40px; /* SectionToSectionDistance */
-  --spacing-label-to-control-sm: 4px;  /* LabelToControlDistanceSmall */
-  --spacing-label-to-control: 10px;    /* LabelToControlDistance */
-  --spacing-label-to-control-md: 16px; /* LabelToControlDistanceMedium */
-  --spacing-label-to-control-lg: 24px; /* LabelToControlDistanceLarge */
-  --spacing-gap-sm: 1px;          /* GapSmall */
-  --spacing-gap-lg: 10px;         /* GapLarge */
+  --spacing-field: var(--size-18); /* FieldSpacing — vertical gap between form fields */
+  --spacing-item: var(--size-1);   /* ItemSpacing — minimal gap between list items */
+  --spacing-field-to-field: var(--size-14); /* FieldToField — legacy field gap */
+  --spacing-section-to-header: var(--size-24); /* SectionToHeaderDistance */
+  --spacing-section-to-section: var(--size-40); /* SectionToSectionDistance */
+  --spacing-label-to-control-sm: var(--size-4); /* LabelToControlDistanceSmall */
+  --spacing-label-to-control: var(--size-10); /* LabelToControlDistance */
+  --spacing-label-to-control-md: var(--size-16); /* LabelToControlDistanceMedium */
+  --spacing-label-to-control-lg: var(--size-24); /* LabelToControlDistanceLarge */
+  --spacing-gap-sm: var(--size-1); /* GapSmall */
+  --spacing-gap-lg: var(--size-10); /* GapLarge */
 
   /* =============================================
      PADDING — shorthand tokens
