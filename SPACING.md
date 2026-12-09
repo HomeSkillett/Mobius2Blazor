@@ -5,7 +5,7 @@
 
 ---
 
-## 1. Size Scale (SizesNew.xaml — 8-point grid)
+## 1. Size Scale (SizesNew.xaml — spacing primitives)
 
 Use these for everything **under 64px**. This is the replacement scale for legacy hardcoded values.
 
@@ -13,12 +13,18 @@ Use these for everything **under 64px**. This is the replacement scale for legac
 |---|---|---|
 | `Sizes_Doubles_Size1` | 1px | `--size-1` |
 | `Sizes_Doubles_Size3` | 3px | `--size-3` |
+| `Sizes_Doubles_Size4` | 4px | `--size-4` |
 | `Sizes_Doubles_Size6` | 6px | `--size-6` |
+| `Sizes_Doubles_Size8` | 8px | `--size-8` |
+| `Sizes_Doubles_Size10` | 10px | `--size-10` |
 | `Sizes_Doubles_Size12` | 12px | `--size-12` |
+| `Sizes_Doubles_Size14` | 14px | `--size-14` |
+| `Sizes_Doubles_Size16` | 16px | `--size-16` |
 | `Sizes_Doubles_Size18` | 18px | `--size-18` |
 | `Sizes_Doubles_Size20` | 20px | `--size-20` |
 | `Sizes_Doubles_Size24` | 24px | `--size-24` |
 | `Sizes_Doubles_Size36` | 36px | `--size-36` |
+| `Sizes_Doubles_Size40` | 40px | `--size-40` |
 | `Sizes_Doubles_Size44` | 44px | `--size-44` |
 | `Sizes_Doubles_Size56` | 56px | `--size-56` |
 
@@ -26,7 +32,7 @@ Use these for everything **under 64px**. This is the replacement scale for legac
 
 ## 2. Spacing Tokens (Sizes.xaml + SizesNew.xaml)
 
-Named semantic spacing values used as GridLengths (for grid column/row gaps) and margins.
+Named semantic spacing values used as GridLengths (for grid column/row gaps) and margins. In CSS each one points at a `--size-*` primitive, e.g. `--spacing-field: var(--size-18)`.
 
 | XAML Key | Value | CSS Token | Context |
 |---|---|---|---|
@@ -385,13 +391,13 @@ Some values appear hardcoded in component XAML. These are the ones that recur an
 | Hardcoded value | Appears in | Nearest token | Notes |
 |---|---|---|---|
 | `2px` (divider) | SplitPanel col/row | `--border-width` | Divider line between panels |
-| `4px` | DetailedListItem Col 0/5, UserCard Col 0 | `--size-3` (nearest) | Edge inset — structural, not token-mapped |
-| `16px` | DetailedListItem Col 4, dialog padding | `--size-12` (nearest) or `--spacing-label-to-control-md` | Context-dependent |
+| `4px` | DetailedListItem Col 0/5, UserCard Col 0 | `--size-4` | Edge inset — structural |
+| `16px` | DetailedListItem Col 4, dialog padding | `--size-16` or `--spacing-label-to-control-md` | Context-dependent |
 | `20px` | NotificationItem Col 1, icon size | `--size-20` / `--icon` | Right margin column or icon |
 | `24px` | Various top margins | `--size-24` / `--spacing-section-to-header` | — |
 | `27px` | MasterDetail list Padding top/bottom | No direct token — midpoint of `--size-24` and `--size-36` | Intentional visual breathing room |
 | `30px` | ListBoxItem left padding | No exact token — between `--size-24` and `--size-36` | Used for checkbox indent-like offset |
-| `40px` | Section margins, MasterList margin | `--size-36` (nearest) or `--spacing-section-to-section` | — |
+| `40px` | Section margins, MasterList margin | `--size-40` or `--spacing-section-to-section` | — |
 | `50px` | CommandHeader height, WindowControl button | `--touch-lg` (56px nearest) or `--btn-lg` (50px exact) | `--btn-lg = 50px` |
 | `113px` | BrandHeightOffset | `--margin-brand-offset` | Caps sidebar top row |
 
@@ -403,7 +409,7 @@ For convenience when writing CSS, all tokens live in `spacingTokens.css` under `
 
 ```css
 /* Size scale */
---size-1, --size-3, --size-6, --size-12, --size-18, --size-20, --size-24, --size-36, --size-44, --size-56
+--size-1, --size-3, --size-4, --size-6, --size-8, --size-10, --size-12, --size-14, --size-16, --size-18, --size-20, --size-24, --size-36, --size-40, --size-44, --size-56
 
 /* Spacing */
 --spacing-field, --spacing-item, --spacing-field-to-field, --spacing-section-to-header
